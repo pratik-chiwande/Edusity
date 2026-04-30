@@ -1,0 +1,39 @@
+.Hero {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(#08003ab3, #08003ab3), url(/edusity_assets/hero.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Hero .content {
+    text-align: center;
+}
+
+.Hero .content h1 {
+    max-width: 750px;
+    font-size: 60px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+.Hero .content p {
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-inline: auto;
+    max-width: 650px;
+}
+@media (max-width: 850px) {
+  .Hero .content h1 {
+    font-size: 36px;
+    padding: 0 15px;
+  }
+
+  .Hero .content p {
+    padding: 0 15px;
+  }
+}

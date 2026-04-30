@@ -1,0 +1,18 @@
+.Footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+    border-top: 1px solid gray;
+    padding: 15px 0px;
+    margin-inline: auto;
+}
+.Footer ul li{
+padding: 10px;
+
+}
+.Footer ul{
+ list-style: none;   
+ display: flex;
+ 
+}

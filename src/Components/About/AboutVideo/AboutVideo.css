@@ -1,0 +1,33 @@
+.AboutVideo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+     /* background-color: darkblue; */
+     z-index: 100;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     display: flex;
+}
+
+.AboutVideo span{
+    position: absolute;
+    /* left: 50%; */
+    padding: 20px;
+    border-radius: 50%;
+    /* border: 2px solid red;
+    transition: all 0.3s ease; */
+}
+.AboutVideo video{
+width: 70%;
+max-width: 850px;
+height: auto;
+border: 4px solid white;
+border-radius: 10px;
+
+}
+.AboutVideo.hide{  
+    display: none;
+}
